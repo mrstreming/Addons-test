@@ -3,7 +3,7 @@ Desarrollos personalizados de Odoo
 
 ## Módulos
 
-- [`test`](test/README.md): módulo mínimo de prueba destinado a Odoo 20.
+- [Mi primer módulo](test/README.md) (`test`): módulo mínimo de prueba destinado a Odoo 20.
 
 ## Flujo de pruebas y despliegue
 

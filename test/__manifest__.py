@@ -1,5 +1,5 @@
 {
-    "name": "Módulo de prueba",
+    "name": "Mi primer módulo",
     "version": "20.0.1.0.0",
     "summary": "Módulo mínimo para comprobar la instalación de addons personalizados",
     "category": "Tools",

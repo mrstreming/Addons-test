@@ -1,4 +1,4 @@
-# Módulo de prueba
+# Mi primer módulo
 
 Addon mínimo destinado a Odoo 20. Sirve para comprobar que Odoo detecta e
 instala los módulos de este repositorio. No añade modelos, menús ni datos.
@@ -14,7 +14,7 @@ instala los módulos de este repositorio. No añade modelos, menús ni datos.
 3. Abre la base de datos con **Connect**. Si el módulo no se ha instalado
    automáticamente según los ajustes de la rama, activa el modo desarrollador,
    actualiza la lista de aplicaciones, quita el filtro «Aplicaciones» y busca
-   «Módulo de prueba» (`test`). Instálalo.
+   «Mi primer módulo» (`test`). Instálalo.
 4. Comprueba que el módulo figura como instalado y que no hay errores en los
    registros. No aparecerá ningún menú nuevo: el módulo es mínimo.
 5. Tras validar dev, fusiona `development` en la rama asignada a **Staging** y
@@ -37,7 +37,7 @@ Referencia: [Crear un módulo en Odoo.sh](https://www.odoo.com/documentation/mas
 1. Añade la ruta absoluta de este repositorio al `addons_path` de tu instancia.
 2. Reinicia Odoo, activa el modo desarrollador y actualiza la lista de aplicaciones.
 3. En Aplicaciones, quita el filtro «Aplicaciones» y busca el nombre técnico `test`
-   o «Módulo de prueba».
+   o «Mi primer módulo».
 4. Instala el módulo.
 
 También puedes instalarlo desde la línea de comandos, usando la configuración
